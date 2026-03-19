@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="prjMenuVoice/prjMenuVoice.csproj" />
+  <Project Path="prjVoice/prjVoice.csproj" />
+  <Project Path="prjVoiceAndMoreVoice/prjVoiceAndMoreVoice.csproj" />
+</Solution>
